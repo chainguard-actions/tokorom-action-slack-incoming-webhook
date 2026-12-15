@@ -4,8 +4,13 @@
   "version": "v1.3.0",
   "commit_sha": "d57bf1eb618f3dae9509afefa70d5774ad3d42bf",
   "url": "https://github.com/tokorom/action-slack-incoming-webhook",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/tokorom/action-slack-incoming-webhook/v1.3.0/sha256-94bb0049c0e2190859a591e005eab49c217b323145646891f0b1d75404bd79fa.tar.gz",
+    "sha256": "94bb0049c0e2190859a591e005eab49c217b323145646891f0b1d75404bd79fa",
+    "size_bytes": 108633
+  }
 }
